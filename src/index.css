@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+.app {
+  padding: 10px;
+}
+
+.swapi-container h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.swapi-input {
+  display: flex;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.api-url {
+  padding: 8px;
+  background: #e7eef9;
+  border: 1px solid #c5d3e8;
+  border-right: none;
+  font-size: 14px;
+}
+
+.swapi-input select {
+  padding: 8px;
+  border: 1px solid #c5d3e8;
+  background: #e7eef9;
+}
+
+.swapi-input input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #c5d3e8;
+  font-size: 14px;
+}
+
+.swapi-input button {
+  padding: 8px 14px;
+  border: none;
+  background: #6c757d;
+  color: white;
+  cursor: pointer;
+}
+
+.result {
+  min-height: 450px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tags {
+  margin-bottom: 10px;
+}
+
+.tags span {
+  display: inline-block;
+  margin-right: 5px;
+  padding: 3px 7px;
+  background: #6c757d;
+  color: white;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+}
+
+.footer {
+  margin-top: 10px;
+}
+
+.clear-btn {
+  padding: 8px 14px;
+  border: none;
+  background: #ffc107;
+  color: #000;
+  cursor: pointer;
+}
